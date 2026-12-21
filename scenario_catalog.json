@@ -1,0 +1,12 @@
+[
+  {"code":"K1","vi":"Dò mật khẩu SSH","en":"SSH brute-force","rules":["100011"]},
+  {"code":"K2","vi":"Quét cổng","en":"Port scanning","rules":["100020"]},
+  {"code":"K3","vi":"Lưu lượng HTTP tăng đột biến","en":"HTTP request spike","rules":["100031"]},
+  {"code":"K4","vi":"Thay đổi tệp được bảo vệ","en":"Protected file changed","rules":["100041"]},
+  {"code":"K5","vi":"Tấn công web – SQL Injection/XSS","en":"Web attack – SQL Injection/XSS","rules":[]},
+  {"code":"K6","vi":"Đăng nhập đáng ngờ","en":"Suspicious login","rules":[]},
+  {"code":"K7","vi":"Bất thường mạng","en":"Network anomaly","rules":[]},
+  {"code":"K8","vi":"Tiến trình đáng ngờ","en":"Suspicious process","rules":[]},
+  {"code":"K9","vi":"Rò rỉ dữ liệu","en":"Data exfiltration","rules":[]},
+  {"code":"K10","vi":"Leo thang đặc quyền","en":"Privilege escalation","rules":[]}
+]

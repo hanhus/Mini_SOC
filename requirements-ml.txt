@@ -1,0 +1,5 @@
+# Optional: Flask/worker work without these when no approved model exists.
+scikit-learn>=1.5,<2
+joblib>=1.4,<2
+numpy>=1.26,<3
+scipy>=1.11,<2

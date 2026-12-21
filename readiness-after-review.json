@@ -1,0 +1,85 @@
+{
+  "mode": "shadow",
+  "incidents": 110,
+  "ai_schema_ready": true,
+  "evidence_schema_ready": true,
+  "raw_alerts": 110,
+  "raw_valid": 110,
+  "simulation_alerts": 0,
+  "malformed_raw": 0,
+  "file_provenance_alerts": 14,
+  "latest_verified_tp": 1,
+  "latest_verified_fp": 0,
+  "latest_uncertain": 0,
+  "exportable_tp": 1,
+  "exportable_fp": 0,
+  "unusable_labels": 0,
+  "event_groups": 1,
+  "models": [],
+  "notification_outbox_ready": true,
+  "missing_raw_alerts": 0,
+  "unverified": 109,
+  "missing_evidence": 0,
+  "labels_by_scenario": {
+    "K1": {
+      "incidents": 31,
+      "tp": 0,
+      "fp": 0,
+      "unverified": 31,
+      "missing_evidence": 0,
+      "exportable_tp": 0,
+      "exportable_fp": 0
+    },
+    "K2": {
+      "incidents": 11,
+      "tp": 0,
+      "fp": 0,
+      "unverified": 11,
+      "missing_evidence": 0,
+      "exportable_tp": 0,
+      "exportable_fp": 0
+    },
+    "K3": {
+      "incidents": 10,
+      "tp": 0,
+      "fp": 0,
+      "unverified": 10,
+      "missing_evidence": 0,
+      "exportable_tp": 0,
+      "exportable_fp": 0
+    },
+    "K4": {
+      "incidents": 15,
+      "tp": 1,
+      "fp": 0,
+      "unverified": 14,
+      "missing_evidence": 0,
+      "exportable_tp": 1,
+      "exportable_fp": 0
+    }
+  },
+  "sample_shortfall": {
+    "tp": 29,
+    "fp": 30
+  },
+  "dependencies": {
+    "sklearn": true,
+    "numpy": true,
+    "scipy": true,
+    "joblib": true
+  },
+  "technical_minimum": {
+    "train_per_class": 20,
+    "validation_per_class": 5,
+    "test_per_class": 5,
+    "distinct_event_groups": 5,
+    "chronological_disjoint_partitions_required": true
+  },
+  "blockers": [
+    "insufficient_verified_examples_in_both_classes",
+    "insufficient_independent_event_groups"
+  ],
+  "can_attempt_split": false,
+  "production_training_verified": false,
+  "origin_verification": "requires_original_wazuh_json_and_analyst_evidence"
+}
